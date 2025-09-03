@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>Form Input Nilai</title>
+</head>
+<body>
+    <h2>Input Nilai Siswa</h2>
+    <form action="/" method="POST">
+        <label for="nama">Nama Siswa:</label><br />
+        <input type="text" id="nama" name="nama" required /><br />
+
+        <label for="nilai">Nilai:</label><br />
+        <input type="number" id="nilai" name="nilai" required min="0" max="100" /><br />
+
+        <button type="submit">Kirim</button>
+    </form>
+
+    {% if pesan %}
+        <p>{{ pesan }}</p>
+    {% endif %}
+</body>
+</html>
